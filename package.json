@@ -1,0 +1,10 @@
+{
+  "name": "neon-rift",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && python3 model.py && cp index.html rift.js vortex.glb node_modules/three/build/three.min.js dist/ && cp node_modules/three/LICENSE dist/three-license.txt"
+  },
+  "dependencies": {
+    "three": "0.158.0"
+  }
+}
